@@ -1,0 +1,38 @@
+release/
+*.log
+
+# Local build products, caches and editor state.
+**/bin/
+**/obj/
+.vs/
+.idea/
+.vscode/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.tmp
+*.bak
+*.user
+*.suo
+*.zip
+*.7z
+
+# Never publish machine-specific settings, credentials or captured input.
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+settings.json
+macros.json
+applications.json
+
+# Keep only reviewed protocol notes; exclude official binaries, raw HID
+# captures, disassembly dumps, local evidence and research tool outputs.
+research/*
+!research/PROTOCOL.md
+!research/official/
+research/official/*
+!research/official/*.md
